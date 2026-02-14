@@ -31,6 +31,3 @@ mvn spring-boot:run
 - GET /api/products/{id} - Get product by ID
 - PUT /api/products/{id} - Update product
 - DELETE /api/products/{id} - Delete product
-
-## Author
-[Your IT Number] - SLIIT
